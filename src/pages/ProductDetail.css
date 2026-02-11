@@ -1,0 +1,197 @@
+/* ====== Imagen principal con zoom ====== */
+.zoom-container {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  transition: background-size 0.2s ease, background-position 0.1s ease;
+}
+
+.zoom-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  pointer-events: none;
+}
+
+/* ====== Modal estilo Apple ====== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* ANTES: background: rgba(30, 30, 30, 0.55); */
+  background: rgba(66, 63, 63, 0.9); /* 🌫️ fondo gris suave */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-box {
+  background: #fff;
+  border-radius: 18px;
+  padding: 28px 36px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.35s ease-in-out;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Roboto", sans-serif;
+}
+
+/* Producto principal dentro del modal */
+.modal-product {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.modal-product img {
+  width: 70px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.modal-product p {
+  margin: 0;
+}
+
+.subtitle {
+  font-weight: 500;
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+
+/* ===== Accesorios recomendados ===== */
+.modal-accessories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.acc-card {
+  background: #f8f8f8;
+  border-radius: 14px;
+  padding: 12px;
+  width: 120px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.acc-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.acc-card img {
+  width: 80px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.acc-name {
+  font-size: 0.83rem;
+  font-weight: 500;
+  margin: 5px 0 2px;
+  color: #222;
+}
+
+.acc-price {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #0071e3;
+  margin-bottom: 6px;
+}
+
+/* Botón pequeño “Agregar” */
+.btn-small {
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-small:hover {
+  background: #333;
+  transform: scale(1.03);
+}
+
+/* ===== Botones inferiores del modal ===== */
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-outline,
+.btn-dark {
+  border-radius: 25px;
+  padding: 8px 18px;
+  border: 1px solid #000;
+  background: transparent;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-dark {
+  background: #000;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: #000;
+  color: #fff;
+}
+
+.btn-dark:hover {
+  background: #333;
+}
+
+/* ===== Animaciones suaves ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 500px) {
+  .modal-box {
+    width: 90%;
+    padding: 20px;
+  }
+  .acc-card {
+    width: 100px;
+  }
+}

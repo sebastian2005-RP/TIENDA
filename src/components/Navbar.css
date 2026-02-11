@@ -1,0 +1,116 @@
+.nike-navbar {
+  background-color: #fff;
+  padding-top: 0.3rem !important;
+  padding-bottom: 0.3rem !important;
+  transition: all 0.3s ease;
+}
+
+.nike-navbar .nav-link {
+  color: #000 !important;
+  font-weight: 500;
+  margin: 0 8px;
+}
+
+.nike-navbar .nav-link:hover {
+  color: #007bff !important;
+}
+
+.profile-dropdown .dropdown-menu-custom {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  z-index: 1000;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  padding: 8px 0;
+}
+
+.dropdown-item-custom {
+  display: block;
+  padding: 8px 16px;
+  color: black;
+  text-decoration: none;
+}
+
+.dropdown-item-custom:hover {
+  background-color: #f1f1f1;
+}
+/* 🔹 Contenedor general */
+.nike-navbar {
+  background-color: white;
+  padding: 0.7rem 1rem;
+}
+
+/* 🔹 Enlaces del menú */
+.navbar-nav .nav-link {
+  color: #000 !important;
+  font-weight: 500;
+  margin: 0 8px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #1a3274 !important; /* Rosa tipo LlamaPhone */
+}
+
+/* 🔹 Buscador */
+.search-container {
+  position: relative;
+  margin-right: 15px;
+  z-index: 2000;
+}
+
+.search-icon {
+  cursor: pointer;
+  font-size: 1rem;
+  color: #000;
+  transition: color 0.2s;
+}
+
+.search-icon:hover {
+  color: #2c2629;
+}
+
+.search-form {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  background-color: white;
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  z-index: 3000;
+  display: flex;
+}
+
+/* 🔹 Dropdown perfil */
+.profile-dropdown {
+  position: relative;
+  margin-left: 10px;
+}
+
+.dropdown-menu-custom {
+  position: absolute;
+  top: 25px;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 3000;
+  min-width: 140px;
+}
+
+.dropdown-item-custom {
+  display: block;
+  padding: 8px 12px;
+  color: black;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.dropdown-item-custom:hover {
+  background-color: #f8f8f8;
+  color: #a526a5;
+}
